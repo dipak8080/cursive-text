@@ -1,0 +1,35 @@
+{
+  "name": "cursive-text",
+  "version": "1.0.0",
+  "description": "Turn any text into cursive Unicode letters you can paste anywhere: Instagram bios, Discord names, TikTok, captions. Zero dependencies.",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    }
+  },
+  "bin": {
+    "cursive-text": "bin/cli.js"
+  },
+  "files": ["src", "bin"],
+  "scripts": {
+    "test": "node --test test/index.test.js"
+  },
+  "keywords": ["cursive", "cursive-text", "cursive-generator", "cursive-font", "unicode", "fancy-text", "script-font", "text-converter", "instagram-fonts", "discord-fonts"],
+  "homepage": "https://cursive-generator.io",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dipak8080/cursive-text.git"
+  },
+  "bugs": {
+    "url": "https://github.com/dipak8080/cursive-text/issues"
+  },
+  "author": "Dipak Sah",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
