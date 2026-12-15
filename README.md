@@ -9,6 +9,8 @@ Hello World  ->  𝓗𝓮𝓵𝓵𝓸 𝓦𝓸𝓻𝓵𝓭   (bold)
 
 No dependencies, about 2 KB, works in Node and the browser. Want to try it without code? Use the free [cursive generator](https://cursive-generator.io) in your browser.
 
+[![NoLogin Verified](https://nologin.tools/badges/flat.svg)](https://nologin.tools/badge/cursive-generator-io)
+
 ## Install
 
 ```bash
